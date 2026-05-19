@@ -1,0 +1,8 @@
+{
+  "name": "Student CRUD API",
+  "description": "A simple RESTful API for managing student records using Express.js and React.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
